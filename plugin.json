@@ -8,6 +8,7 @@
     "url": "https://github.com/GeorgeZeng997"
   },
   "repository": "https://github.com/GeorgeZeng997/easyeda-pro-gemini",
+  "disabled": true,
   "suggestedPrompts": [
     "Run the full 7-stage pre-fab scorecard on my EasyEDA Pro .eprj3 project folder",
     "Audit my PCB silkscreen, routing, thermal Tj, and EMC rules and auto-suggest clean silkscreen fixes",

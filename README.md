@@ -33,7 +33,7 @@
 
 ### Google Antigravity (Recommended)
 
-Clone and copy this repository into your global Antigravity plugins directory. Antigravity automatically discovers `plugin.json`, activates `rules/AGENTS.md`, and loads all 9 skills on your next turn.
+Clone and copy this repository into your global Antigravity plugins directory. The plugin ships turned off by default (`"disabled": true` in `plugin.json`) so non-hardware workspaces stay completely clean — simply toggle **EasyEDA Pro Full-Stack PCB Guardian** on in Antigravity Customizations whenever you are designing or reviewing a PCB.
 
 ```powershell
 # Windows PowerShell
