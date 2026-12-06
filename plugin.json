@@ -1,0 +1,16 @@
+{
+  "name": "easyeda-pro-gemini",
+  "displayName": "EasyEDA Pro Full-Stack PCB Guardian",
+  "version": "1.0.0",
+  "description": "Original Gemini & Google Antigravity full-stack hardware design review plugin for EasyEDA Pro V3: native offline .eprj3/.esch2/.epcb2 parsers + 7-stage pre-fab gate covering Sch-to-PCB cross-verify, revision diff, deep circuit formulas, extended EMC pre-compliance, IPC-2221 thermal/ampacity, silkscreen-off-pad auto-solver, routing/RF keepout DFM, Gerber/Excellon verification, LCSC live stock, SPICE testbenches, What-If simulation, and datasheet caching.",
+  "author": {
+    "name": "GeorgeZeng997",
+    "url": "https://github.com/GeorgeZeng997"
+  },
+  "repository": "https://github.com/GeorgeZeng997/easyeda-pro-gemini",
+  "suggestedPrompts": [
+    "Run the full 7-stage pre-fab scorecard on my EasyEDA Pro .eprj3 project folder",
+    "Audit my PCB silkscreen, routing, thermal Tj, and EMC rules and auto-suggest clean silkscreen fixes",
+    "Verify my exported Gerber ZIP, cross-check schematic vs PCB, and check live JLCPCB/LCSC stock"
+  ]
+}
